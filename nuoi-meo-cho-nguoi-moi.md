@@ -41,10 +41,10 @@ Bạn có thể nhận nuôi từ trạm cứu hộ, người quen hoặc mua �
 
 ### Đồ cần có trước ngày đón mèo
 
-- [ ] Lồng hoặc túi vận chuyển chắc chắn
-- [ ] Khay vệ sinh, cát và xẻng xúc
-- [ ] Bát ăn và bát nước riêng, bằng inox hoặc sứ
-- [ ] Thức ăn đúng loại mèo đang ăn ở chỗ cũ
+- [X] Lồng hoặc túi vận chuyển chắc chắn
+- [X] Khay vệ sinh, cát và xẻng xúc
+- [X] Bát ăn và bát nước riêng, bằng inox hoặc sứ
+- [X] Thức ăn đúng loại mèo đang ăn ở chỗ cũ
 - [ ] Trụ hoặc tấm cào móng
 - [ ] Chỗ nằm và chỗ trốn (thùng carton là đủ)
 - [ ] Đồ chơi: cần câu, bóng
